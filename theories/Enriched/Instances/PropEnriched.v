@@ -1,7 +1,7 @@
 Require Import
-  EnrichedPreorder.Ordinary.Proset
+  EnrichedPreorder.Ordinary.Structures.Proset
   EnrichedPreorder.Ordinary.Instances.Prop
-  EnrichedPreorder.Enriched.Proset.
+  EnrichedPreorder.Enriched.Structures.Proset.
 
 Program Definition PropEnriched@{a}
   (A : Proset@{a})

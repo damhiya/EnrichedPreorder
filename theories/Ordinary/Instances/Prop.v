@@ -1,6 +1,6 @@
 Require Import
-  EnrichedPreorder.Ordinary.Proset
-  EnrichedPreorder.Ordinary.MonoidalProset.
+  EnrichedPreorder.Ordinary.Structures.Proset
+  EnrichedPreorder.Ordinary.Structures.Monoidal.
 
 #[universes(polymorphic=no)]
 Program Canonical PropP : Proset :=

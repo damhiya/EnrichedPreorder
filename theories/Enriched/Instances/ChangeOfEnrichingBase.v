@@ -1,7 +1,7 @@
 Require Import
-  EnrichedPreorder.Ordinary.Proset
-  EnrichedPreorder.Ordinary.MonoidalProset
-  EnrichedPreorder.Enriched.Proset.
+  EnrichedPreorder.Ordinary.Structures.Proset
+  EnrichedPreorder.Ordinary.Structures.Monoidal
+  EnrichedPreorder.Enriched.Structures.Proset.
 
 Open Scope ordinary_proset_scope.
 
