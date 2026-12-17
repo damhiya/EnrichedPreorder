@@ -45,10 +45,10 @@ Notation "I{ M }" := (@MonStr.unit _ M) (format "I{ M }") : ordinary_proset_scop
 
 Module isSymmetric.
 
+  #[mode="! !"]
   Class isSymmetric@{u} {A : Proset@{u}} (M : MonStr A) : Prop :=
     { braid : forall x y, x ⊗{M} y ≡ y ⊗{M} x
     }.
-  Hint Mode isSymmetric ! ! : typeclass_instances.
 
 End isSymmetric.
 Export isSymmetric (isSymmetric).
