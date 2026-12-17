@@ -1,5 +1,26 @@
 {
   "nodes": {
+    "Coqtail-mcp": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796888156,
+        "narHash": "sha256-1EYvGeROT46RGpiipmkQnZQc9BfkaFxIRZusvbGuDoA=",
+        "owner": "park-sunho",
+        "repo": "Coqtail-mcp",
+        "rev": "47fb5f9bc34fce2be9dc05abc103a60ab78bb6fb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "park-sunho",
+        "ref": "main",
+        "repo": "Coqtail-mcp",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1795085501,
@@ -18,6 +39,7 @@
     },
     "root": {
       "inputs": {
+        "Coqtail-mcp": "Coqtail-mcp",
         "nixpkgs": "nixpkgs"
       }
     }
