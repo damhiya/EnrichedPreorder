@@ -5,16 +5,16 @@ Require Import
 #[universes(polymorphic=no)]
 Program Canonical PropP : Proset :=
   {|
-    Proset_ob := Prop;
-    Proset_hom := fun x y => x -> y;
+    Proset.ob := Prop;
+    Proset.hom := fun x y => x -> y;
   |}.
 Next Obligation. firstorder. Qed.
 Next Obligation. firstorder. Qed.
 
 Program Canonical PropMS: MonStr PropP :=
   {|
-    MonStr_prod := fun x y => x /\ y;
-    MonStr_unit := True;
+    MonStr.prod := fun x y => x /\ y;
+    MonStr.unit := True;
   |}.
 Next Obligation. firstorder. Qed.
 Next Obligation. firstorder. Qed.
@@ -26,8 +26,8 @@ Next Obligation. firstorder. Qed.
 
 Canonical PropMP : MonProset :=
   {|
-    MonProset_Proset := PropP;
-    MonProset_MonStr := PropMS;
+    MonProset.Proset := PropP;
+    MonProset.MonStr := PropMS;
   |}.
 
 #[global] Instance PropMP_isSymmetric : isSymmetric PropMP.
@@ -35,6 +35,6 @@ Proof. firstorder. Qed.
 
 Canonical PropSMP : SymMonProset :=
   {|
-    SymMonProset_MonProset := PropMP;
-    SymMonProset_isSymmetric := PropMP_isSymmetric
+    SymMonProset.MonProset := PropMP;
+    SymMonProset.isSymmetric := PropMP_isSymmetric
   |}.

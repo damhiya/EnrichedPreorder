@@ -7,12 +7,12 @@ Program Definition PropEnriched@{a}
   (A : Proset@{a})
   : EnrichedProset@{_ a} PropMP :=
   {|
-    EnrichedProset_ob := A.(Proset_ob);
-    EnrichedProset_hom := A.(Proset_hom);
+    EnrichedProset.ob := A.(Proset.ob);
+    EnrichedProset.hom := A.(Proset.hom);
   |}.
 Next Obligation.
-  simpl. intros A x _. eapply Proset_refl.
+  simpl. intros A x _. eapply Proset.refl.
 Qed.
 Next Obligation.
-  simpl. intros A x y z [H1 H2]. eauto using Proset_trans.
+  simpl. intros A x y z [H1 H2]. eauto using Proset.trans.
 Qed.
