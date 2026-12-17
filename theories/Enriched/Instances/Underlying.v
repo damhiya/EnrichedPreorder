@@ -19,7 +19,7 @@ Qed.
 Next Obligation.
   simpl. intros V A x y z H1 H2.
   eapply Proset.trans.
-  { eapply MonStr.unit_left with (M := V). }
+  { eapply MonStr.unit_left_inv with (M := V). }
   eapply Proset.trans.
   { eapply MonStr.prod_isBifunctor; [eapply H1| eapply H2]. }
   eapply EnrichedProset.trans.

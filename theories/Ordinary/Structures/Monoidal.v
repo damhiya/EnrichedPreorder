@@ -10,9 +10,9 @@ Module MonStr.
     ; prod_isBifunctor : forall x x' y y', x ⊑ x' -> y ⊑ y' -> prod x y ⊑ prod x' y'
     ; assoc : forall x y z, prod (prod x y) z ⊑ prod x (prod y z)
     ; assoc_inv : forall x y z, prod x (prod y z) ⊑ prod (prod x y) z
-    ; unit_left : forall x, x ⊑ prod unit x
+    ; unit_left : forall x, prod unit x ⊑ x
     ; unit_left_inv : forall x, x ⊑ prod unit x
-    ; unit_right : forall x, x ⊑ prod x unit
+    ; unit_right : forall x, prod x unit ⊑ x
     ; unit_right_inv : forall x, x ⊑ prod x unit
     } as M.
 
