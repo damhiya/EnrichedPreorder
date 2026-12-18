@@ -1,4 +1,5 @@
 Require Import
+  EnrichedPreorder.Notations
   EnrichedPreorder.Ordinary.Structures.Proset
   EnrichedPreorder.Ordinary.Structures.Monoidal.
 
@@ -22,17 +23,13 @@ End EnrichedProset.
 Export EnrichedProset (EnrichedProset).
 Export (coercions) EnrichedProset.
 
-Declare Scope enriched_proset_scope.
-Delimit Scope enriched_proset_scope with ep.
-
-Infix "⊑" := EnrichedProset.hom
-  (at level 70, no associativity) : enriched_proset_scope.
+Infix "⊑" := EnrichedProset.hom : enriched_proset_scope.
 Notation "(⊑)" := EnrichedProset.hom
-  (at level 0, only parsing) : enriched_proset_scope.
+  (only parsing) : enriched_proset_scope.
 Infix "⊑{ A }" := (@EnrichedProset.hom _ A)
-  (at level 70, no associativity, only parsing) : enriched_proset_scope.
+  (only parsing) : enriched_proset_scope.
 Notation "(⊑{ A } )" := (@EnrichedProset.hom _ A)
-  (at level 0, only parsing) : enriched_proset_scope.
+  (only parsing) : enriched_proset_scope.
 
 Module EnrichedFunctor.
 

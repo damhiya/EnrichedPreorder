@@ -1,3 +1,5 @@
+Require Import EnrichedPreorder.Notations.
+
 (* We do not use Reflexive/Transitive typeclass from the corelib
    in order to avoid universe level constraint. *)
 Module Proset.
@@ -22,20 +24,17 @@ End Proset.
 Export Proset(Proset).
 Export (coercions) Proset.
 
-Declare Scope ordinary_proset_scope.
-Delimit Scope ordinary_proset_scope with op.
-
 #[local] Open Scope ordinary_proset_scope.
 
-Infix "⊑" := Proset.hom (at level 70, no associativity) : ordinary_proset_scope.
-Notation "(⊑)" := Proset.hom (at level 0, only parsing) : ordinary_proset_scope.
-Infix "⊑{ A }" := (@Proset.hom A) (at level 70, no associativity, only parsing) : ordinary_proset_scope.
-Notation"(⊑{ A } )" := (@Proset.hom A) (at level 0, only parsing) : ordinary_proset_scope.
+Infix "⊑" := Proset.hom : ordinary_proset_scope.
+Notation "(⊑)" := Proset.hom (only parsing) : ordinary_proset_scope.
+Infix "⊑{ A }" := (@Proset.hom A) (only parsing) : ordinary_proset_scope.
+Notation "(⊑{ A } )" := (@Proset.hom A) (only parsing) : ordinary_proset_scope.
 
-Infix "≡" := Proset.iso (at level 70, no associativity) : ordinary_proset_scope.
-Notation "(≡)" := Proset.iso (at level 0, only parsing) : ordinary_proset_scope.
-Infix "≡{ A }" := (@Proset.iso A) (at level 70, no associativity, only parsing) : ordinary_proset_scope.
-Notation"(≡{ A } )" := (@Proset.iso A) (at level 0, only parsing) : ordinary_proset_scope.
+Infix "≡" := Proset.iso : ordinary_proset_scope.
+Notation "(≡)" := Proset.iso (only parsing) : ordinary_proset_scope.
+Infix "≡{ A }" := (@Proset.iso A) (only parsing) : ordinary_proset_scope.
+Notation "(≡{ A } )" := (@Proset.iso A) (only parsing) : ordinary_proset_scope.
 
 Module Functor.
 

@@ -1,4 +1,5 @@
 Require Import
+  EnrichedPreorder.Notations
   EnrichedPreorder.Ordinary.Structures.Proset
   EnrichedPreorder.Ordinary.Structures.Monoidal
   EnrichedPreorder.Enriched.Structures.Proset.

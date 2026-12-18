@@ -1,4 +1,6 @@
-Require Import EnrichedPreorder.Ordinary.Structures.Proset.
+Require Import
+  EnrichedPreorder.Notations
+  EnrichedPreorder.Ordinary.Structures.Proset.
 
 #[local] Open Scope ordinary_proset_scope.
 
@@ -40,8 +42,8 @@ End MonProset.
 Export MonProset (MonProset).
 Export (coercions) MonProset.
 
-Notation "x ⊗{ M } y" := (@MonStr.prod _ M x y) (at level 65, no associativity, format "x  ⊗{ M }  y") : ordinary_proset_scope.
-Notation "I{ M }" := (@MonStr.unit _ M) (format "I{ M }") : ordinary_proset_scope.
+Notation "x ⊗{ M } y" := (@MonStr.prod _ M x y) : ordinary_proset_scope.
+Notation "I{ M }" := (@MonStr.unit _ M) : ordinary_proset_scope.
 
 Module LaxMonFunctor.
 

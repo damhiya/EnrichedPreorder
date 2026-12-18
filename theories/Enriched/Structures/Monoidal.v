@@ -1,4 +1,5 @@
 Require Import
+  EnrichedPreorder.Notations
   EnrichedPreorder.Ordinary.Structures.Proset
   EnrichedPreorder.Ordinary.Structures.Monoidal
   EnrichedPreorder.Ordinary.Structures.SymmetricMonoidal
@@ -37,10 +38,8 @@ End EnrichedMonStr.
 Export EnrichedMonStr (EnrichedMonStr).
 
 Notation "x ⊗{ M } y" := (@EnrichedMonStr.prod _ _ M x y)
-  (at level 65, no associativity, format "x  ⊗{ M }  y")
   : enriched_proset_scope.
-Notation "I{ M }" := (@EnrichedMonStr.unit _ _ M)
-  (format "I{ M }") : enriched_proset_scope.
+Notation "I{ M }" := (@EnrichedMonStr.unit _ _ M) : enriched_proset_scope.
 
 Module EnrichedMonProset.
 

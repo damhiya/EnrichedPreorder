@@ -1,4 +1,6 @@
-Require Import EnrichedPreorder.Ordinary.Structures.Proset.
+Require Import
+  EnrichedPreorder.Notations
+  EnrichedPreorder.Ordinary.Structures.Proset.
 
 Open Scope ordinary_proset_scope.
 
