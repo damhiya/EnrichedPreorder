@@ -12,6 +12,27 @@ Module SymMonStr.
     ; braid : forall x y, x ⊗{MonStr} y ≡ y ⊗{MonStr} x
     }.
 
+  Lemma interchange@{u}
+    (A : Proset@{u})
+    (M : SymMonStr A)
+    (x y z w : A)
+    : (x ⊗{M} y) ⊗{M} (z ⊗{M} w) ⊑ (x ⊗{M} z) ⊗{M} (y ⊗{M} w).
+  Proof.
+    eapply Proset.trans.
+    { eapply MonStr.assoc. }
+    eapply Proset.trans.
+    2:{ eapply MonStr.assoc_inv. }
+    eapply MonStr.prod_isBifunctor.
+    { eapply Proset.refl. }
+    eapply Proset.trans.
+    { eapply SymMonStr.braid. }
+    eapply Proset.trans.
+    { eapply MonStr.assoc. }
+    eapply MonStr.prod_isBifunctor.
+    { eapply Proset.refl. }
+    { eapply SymMonStr.braid. }
+  Qed.
+
 End SymMonStr.
 Export SymMonStr (SymMonStr).
 Export (coercions) SymMonStr.
@@ -33,23 +54,3 @@ Module SymMonProset.
 End SymMonProset.
 Export SymMonProset (SymMonProset).
 Export (coercions) SymMonProset.
-
-Lemma interchange@{v}
-  (M : SymMonProset@{v})
-  (x y z w : M)
-  : (x ⊗{M} y) ⊗{M} (z ⊗{M} w) ⊑ (x ⊗{M} z) ⊗{M} (y ⊗{M} w).
-Proof.
-  eapply Proset.trans.
-  { eapply MonStr.assoc. }
-  eapply Proset.trans.
-  2:{ eapply MonStr.assoc_inv. }
-  eapply MonStr.prod_isBifunctor.
-  { eapply Proset.refl. }
-  eapply Proset.trans.
-  { eapply SymMonStr.braid. }
-  eapply Proset.trans.
-  { eapply MonStr.assoc. }
-  eapply MonStr.prod_isBifunctor.
-  { eapply Proset.refl. }
-  { eapply SymMonStr.braid. }
-Qed.
