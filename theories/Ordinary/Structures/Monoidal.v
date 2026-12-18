@@ -32,7 +32,7 @@ Export MonStr (MonStr).
 Module MonProset.
 
   Record MonProset@{u} : Type@{u+1} :=
-    { #[global] Proset :> Proset@{u}
+    { Proset :> Proset@{u}
     ; MonStr :> MonStr.MonStr Proset
     } as M.
 

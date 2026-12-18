@@ -44,7 +44,7 @@ Notation "I{ M }" := (@EnrichedMonStr.unit _ _ M)
 Module EnrichedMonProset.
 
   Record EnrichedMonProset@{v a} (V : SymMonProset@{v}) : Type@{max(v,a+1)} :=
-    { #[global] EnrichedProset :> EnrichedProset@{v a} V
+    { EnrichedProset :> EnrichedProset@{v a} V
     ; EnrichedMonStr :> EnrichedMonStr.EnrichedMonStr V EnrichedProset
     } as M.
 
