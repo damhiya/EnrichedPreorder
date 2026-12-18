@@ -1,6 +1,7 @@
 Require Import
   EnrichedPreorder.Ordinary.Structures.Proset
   EnrichedPreorder.Ordinary.Structures.Monoidal
+  EnrichedPreorder.Ordinary.Structures.SymmetricMonoidal
   EnrichedPreorder.Enriched.Structures.Proset.
 
 #[local] Open Scope ordinary_proset_scope.
@@ -13,13 +14,13 @@ Module EnrichedMonStr.
     : Type@{a} :=
     { prod : A -> A -> A
     ; unit : A
-    ; prod_isEnrichedBifunctor : forall x x' y y', (x ⊑ x')%ep ⊗{V} (y ⊑ y')%ep ⊑ (prod x y ⊑ prod x' y')%ep
-    ; assoc : forall x y z, I{V} ⊑ (prod (prod x y) z ⊑ prod x (prod y z))%ep
-    ; assoc_inv : forall x y z, I{V} ⊑ (prod x (prod y z) ⊑ prod (prod x y) z)%ep
-    ; unit_left : forall x, I{V} ⊑ (prod unit x ⊑ x)%ep
-    ; unit_left_inv : forall x, I{V} ⊑ (x ⊑ prod unit x)%ep
-    ; unit_right : forall x, I{V} ⊑ (prod x unit ⊑ x)%ep
-    ; unit_right_inv : forall x, I{V} ⊑ (x ⊑ prod x unit)%ep
+    ; prod_isEnrichedBifunctor : forall x x' y y', (x ⊑{A} x')%ep ⊗{V} (y ⊑{A} y')%ep ⊑ (prod x y ⊑{A} prod x' y')%ep
+    ; assoc : forall x y z, I{V} ⊑ (prod (prod x y) z ⊑{A} prod x (prod y z))%ep
+    ; assoc_inv : forall x y z, I{V} ⊑ (prod x (prod y z) ⊑{A} prod (prod x y) z)%ep
+    ; unit_left : forall x, I{V} ⊑ (prod unit x ⊑{A} x)%ep
+    ; unit_left_inv : forall x, I{V} ⊑ (x ⊑{A} prod unit x)%ep
+    ; unit_right : forall x, I{V} ⊑ (prod x unit ⊑{A} x)%ep
+    ; unit_right_inv : forall x, I{V} ⊑ (x ⊑{A} prod x unit)%ep
     } as M.
 
   #[global] Arguments prod {V A M} x y.

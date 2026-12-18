@@ -43,27 +43,6 @@ Export (coercions) MonProset.
 Notation "x ⊗{ M } y" := (@MonStr.prod _ M x y) (at level 65, no associativity, format "x  ⊗{ M }  y") : ordinary_proset_scope.
 Notation "I{ M }" := (@MonStr.unit _ M) (format "I{ M }") : ordinary_proset_scope.
 
-Module isSymmetric.
-
-  #[mode="! !"]
-  Class isSymmetric@{u} {A : Proset@{u}} (M : MonStr A) : Prop :=
-    { braid : forall x y, x ⊗{M} y ≡ y ⊗{M} x
-    }.
-
-End isSymmetric.
-Export isSymmetric (isSymmetric).
-
-Module SymMonProset.
-
-  Record SymMonProset@{u} : Type@{u+1} :=
-    { MonProset :> MonProset@{u}
-    ; isSymmetric :: isSymmetric MonProset
-    }.
-
-End SymMonProset.
-Export SymMonProset (SymMonProset).
-Export (coercions, hints) SymMonProset.
-
 Module LaxMonFunctor.
 
   Record LaxMonFunctor@{u v} (A : MonProset@{u}) (B : MonProset@{v}) : Type@{u} :=
@@ -76,22 +55,3 @@ End LaxMonFunctor.
 Export LaxMonFunctor (LaxMonFunctor).
 Export (coercions) LaxMonFunctor.
 
-Lemma interchange@{v}
-  {V : MonProset@{v}} {SYM: isSymmetric V}
-  (x y z w : V)
-  : (x ⊗{V} y) ⊗{V} (z ⊗{V} w) ⊑ (x ⊗{V} z) ⊗{V} (y ⊗{V} w).
-Proof.
-  eapply Proset.trans.
-  { eapply MonStr.assoc. }
-  eapply Proset.trans.
-  2:{ eapply MonStr.assoc_inv. }
-  eapply MonStr.prod_isBifunctor.
-  { eapply Proset.refl. }
-  eapply Proset.trans.
-  { eapply isSymmetric.braid. }
-  eapply Proset.trans.
-  { eapply MonStr.assoc. }
-  eapply MonStr.prod_isBifunctor.
-  { eapply Proset.refl. }
-  { eapply isSymmetric.braid. }
-Qed.

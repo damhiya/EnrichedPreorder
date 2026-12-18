@@ -1,6 +1,7 @@
 Require Import
   EnrichedPreorder.Ordinary.Structures.Proset
-  EnrichedPreorder.Ordinary.Structures.Monoidal.
+  EnrichedPreorder.Ordinary.Structures.Monoidal
+  EnrichedPreorder.Ordinary.Structures.SymmetricMonoidal.
 
 #[universes(polymorphic=no)]
 Program Canonical PropP : Proset :=
@@ -11,7 +12,7 @@ Program Canonical PropP : Proset :=
 Next Obligation. firstorder. Qed.
 Next Obligation. firstorder. Qed.
 
-Program Canonical PropMS: MonStr PropP :=
+Program Canonical PropMS : MonStr PropP :=
   {|
     MonStr.prod := fun x y => x /\ y;
     MonStr.unit := True;
@@ -30,11 +31,14 @@ Canonical PropMP : MonProset :=
     MonProset.MonStr := PropMS;
   |}.
 
-#[global] Instance PropMP_isSymmetric : isSymmetric PropMP.
-Proof. firstorder. Qed.
+Program Canonical PropSMS : SymMonStr PropP :=
+  {|
+    SymMonStr.MonStr := PropMS
+  |}.
+Next Obligation. firstorder. Qed.
 
 Canonical PropSMP : SymMonProset :=
   {|
-    SymMonProset.MonProset := PropMP;
-    SymMonProset.isSymmetric := PropMP_isSymmetric
+    SymMonProset.Proset := PropP;
+    SymMonProset.SymMonStr := PropSMS;
   |}.
