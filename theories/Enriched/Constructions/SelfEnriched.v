@@ -22,3 +22,5 @@ Next Obligation.
   intros V x y z.
   eapply SymMonCloStr.compose.
 Qed.
+
+#[global] Coercion SelfEnriched : SymMonCloProset >-> EnrichedProset.
