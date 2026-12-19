@@ -1,6 +1,6 @@
 Require Import
   EnrichedPreorder.Notations
-  EnrichedPreorder.Ordinary.Structures.Proset.
+  EnrichedPreorder.Ordinary.Prosets.Proset.
 
 #[local] Open Scope ordinary_proset_scope.
 

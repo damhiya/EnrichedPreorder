@@ -1,10 +1,10 @@
 Require Import
   EnrichedPreorder.Notations
-  EnrichedPreorder.Ordinary.Structures.Proset
-  EnrichedPreorder.Ordinary.Structures.Monoidal
-  EnrichedPreorder.Ordinary.Structures.SymmetricMonoidal
-  EnrichedPreorder.Ordinary.Structures.SymmetricMonoidalClosed
-  EnrichedPreorder.Enriched.Structures.Proset.
+  EnrichedPreorder.Ordinary.Prosets.Proset
+  EnrichedPreorder.Ordinary.Prosets.Monoidal
+  EnrichedPreorder.Ordinary.Prosets.SymmetricMonoidal
+  EnrichedPreorder.Ordinary.Prosets.SymmetricMonoidalClosed
+  EnrichedPreorder.Enriched.Prosets.Proset.
 
 Program Definition SelfEnriched@{v}
   (V : SymMonCloProset@{v})

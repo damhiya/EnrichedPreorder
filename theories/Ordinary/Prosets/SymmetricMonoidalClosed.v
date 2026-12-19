@@ -1,8 +1,8 @@
 Require Import
   EnrichedPreorder.Notations
-  EnrichedPreorder.Ordinary.Structures.Proset
-  EnrichedPreorder.Ordinary.Structures.Monoidal
-  EnrichedPreorder.Ordinary.Structures.SymmetricMonoidal.
+  EnrichedPreorder.Ordinary.Prosets.Proset
+  EnrichedPreorder.Ordinary.Prosets.Monoidal
+  EnrichedPreorder.Ordinary.Prosets.SymmetricMonoidal.
 
 #[local] Open Scope ordinary_proset_scope.
 

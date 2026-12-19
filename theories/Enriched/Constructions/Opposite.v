@@ -1,9 +1,9 @@
 Require Import
   EnrichedPreorder.Notations
-  EnrichedPreorder.Ordinary.Structures.Proset
-  EnrichedPreorder.Ordinary.Structures.Monoidal
-  EnrichedPreorder.Ordinary.Structures.SymmetricMonoidal
-  EnrichedPreorder.Enriched.Structures.Proset.
+  EnrichedPreorder.Ordinary.Prosets.Proset
+  EnrichedPreorder.Ordinary.Prosets.Monoidal
+  EnrichedPreorder.Ordinary.Prosets.SymmetricMonoidal
+  EnrichedPreorder.Enriched.Prosets.Proset.
 
 Program Definition Op@{v a}
   {V : SymMonProset@{v}}
