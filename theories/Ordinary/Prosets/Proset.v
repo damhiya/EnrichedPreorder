@@ -39,9 +39,11 @@ Notation "(≡{ A } )" := (@Proset.iso A) (only parsing) : ordinary_proset_scope
 Module Functor.
 
   Record Functor@{u v} (A : Proset@{u}) (B : Proset@{v}) : Type@{max(u,v)} :=
-    { func :> A -> B
-    ; mono : forall x x', x ⊑ x' -> func x ⊑ func x'
+    { ob :> A -> B
+    ; hom : forall x x', x ⊑ x' -> ob x ⊑ ob x'
     } as f.
+
+  Definition mono@{u v} := Functor.hom@{u v}.
 
 End Functor.
 Export Functor (Functor).

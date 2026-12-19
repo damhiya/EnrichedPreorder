@@ -38,7 +38,7 @@ Module SymMonCloStr.
     eapply ihom_adjoint with (x := ihom _ _ _ ⊗{M} ihom _ _ _).
     eapply Proset.trans. { eapply MonStr.assoc. }
     eapply Proset.trans.
-    { eapply MonStr.prod_isBifunctor.
+    { eapply MonStr.prod_hom.
       - eapply Proset.refl.
       - eapply eval.
     }

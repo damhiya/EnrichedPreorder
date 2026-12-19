@@ -38,9 +38,11 @@ Module EnrichedFunctor.
     (A : EnrichedProset@{v a} V)
     (B : EnrichedProset@{v b} V)
     : Type@{max(a,b)} :=
-    { func :> A -> B
-    ; mono : forall x y, (x ⊑ y)%ep ⊑{V} (func x ⊑ func y)%ep
+    { ob :> A -> B
+    ; hom : forall x y, (x ⊑ y)%ep ⊑{V} (ob x ⊑ ob y)%ep
     } as f.
+
+  Definition mono@{v a b} {V : MonProset@{v}} := @EnrichedFunctor.hom@{v a b} V.
 
 End EnrichedFunctor.
 Export EnrichedFunctor (EnrichedFunctor).

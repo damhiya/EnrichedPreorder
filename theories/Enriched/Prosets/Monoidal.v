@@ -15,7 +15,7 @@ Module EnrichedMonStr.
     : Type@{a} :=
     { prod : A -> A -> A
     ; unit : A
-    ; prod_isEnrichedBifunctor : forall x x' y y', (x ⊑{A} x')%ep ⊗{V} (y ⊑{A} y')%ep ⊑ (prod x y ⊑{A} prod x' y')%ep
+    ; prod_hom : forall x x' y y', (x ⊑{A} x')%ep ⊗{V} (y ⊑{A} y')%ep ⊑ (prod x y ⊑{A} prod x' y')%ep
     ; assoc : forall x y z, I{V} ⊑ (prod (prod x y) z ⊑{A} prod x (prod y z))%ep
     ; assoc_inv : forall x y z, I{V} ⊑ (prod x (prod y z) ⊑{A} prod (prod x y) z)%ep
     ; unit_left : forall x, I{V} ⊑ (prod unit x ⊑{A} x)%ep
@@ -26,7 +26,7 @@ Module EnrichedMonStr.
 
   #[global] Arguments prod {V A M} x y.
   #[global] Arguments unit {V A M}.
-  #[global] Arguments prod_isEnrichedBifunctor V A M x x' y y' : assert.
+  #[global] Arguments prod_hom V A M x x' y y' : assert.
   #[global] Arguments assoc V A M x y z : assert.
   #[global] Arguments assoc_inv V A M x y z : assert.
   #[global] Arguments unit_left V A M x : assert.

@@ -22,6 +22,6 @@ Next Obligation.
   eapply Proset.trans.
   { eapply MonStr.unit_left_inv with (M := V). }
   eapply Proset.trans.
-  { eapply MonStr.prod_isBifunctor; [eapply H1| eapply H2]. }
+  { eapply MonStr.prod_hom; [eapply H1| eapply H2]. }
   eapply EnrichedProset.trans.
 Qed.

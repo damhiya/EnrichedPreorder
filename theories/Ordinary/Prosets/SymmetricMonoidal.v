@@ -22,13 +22,13 @@ Module SymMonStr.
     { eapply MonStr.assoc. }
     eapply Proset.trans.
     2:{ eapply MonStr.assoc_inv. }
-    eapply MonStr.prod_isBifunctor.
+    eapply MonStr.prod_hom.
     { eapply Proset.refl. }
     eapply Proset.trans.
     { eapply SymMonStr.braid. }
     eapply Proset.trans.
     { eapply MonStr.assoc. }
-    eapply MonStr.prod_isBifunctor.
+    eapply MonStr.prod_hom.
     { eapply Proset.refl. }
     { eapply SymMonStr.braid. }
   Qed.

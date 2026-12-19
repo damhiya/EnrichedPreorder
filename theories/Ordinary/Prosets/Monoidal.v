@@ -9,7 +9,7 @@ Module MonStr.
   Record MonStr@{u} (A : Proset@{u}) : Type@{u} :=
     { prod : A -> A -> A
     ; unit : A
-    ; prod_isBifunctor : forall x x' y y', x ⊑ x' -> y ⊑ y' -> prod x y ⊑ prod x' y'
+    ; prod_hom : forall x x' y y', x ⊑ x' -> y ⊑ y' -> prod x y ⊑ prod x' y'
     ; assoc : forall x y z, prod (prod x y) z ⊑ prod x (prod y z)
     ; assoc_inv : forall x y z, prod x (prod y z) ⊑ prod (prod x y) z
     ; unit_left : forall x, prod unit x ⊑ x
@@ -20,7 +20,7 @@ Module MonStr.
 
   #[global] Arguments prod {A M} x y.
   #[global] Arguments unit {A M}.
-  #[global] Arguments prod_isBifunctor A M x x' y y' _ _: assert.
+  #[global] Arguments prod_hom A M x x' y y' _ _ : assert.
   #[global] Arguments assoc A M x y z : assert.
   #[global] Arguments assoc_inv A M x y z : assert.
   #[global] Arguments unit_left A M x : assert.
