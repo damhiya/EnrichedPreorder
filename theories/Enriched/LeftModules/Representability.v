@@ -5,7 +5,7 @@ Require Import
   EnrichedPreorder.Enriched.Prosets.Proset
   EnrichedPreorder.Enriched.LeftModules.LeftModule.
 
-Open Scope ordinary_proset_scope.
+#[local] Open Scope ordinary_proset_scope.
 
 Definition represents@{v a}
   {V : MonProset@{v}}

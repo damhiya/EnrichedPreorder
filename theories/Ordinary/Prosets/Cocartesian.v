@@ -2,7 +2,7 @@ Require Import
   EnrichedPreorder.Notations
   EnrichedPreorder.Ordinary.Prosets.Proset.
 
-Open Scope ordinary_proset_scope.
+#[local] Open Scope ordinary_proset_scope.
 
 Module CocartMonStr.
 

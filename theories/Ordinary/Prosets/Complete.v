@@ -3,7 +3,7 @@ Require Import
   EnrichedPreorder.Ordinary.Prosets.Proset
   EnrichedPreorder.Ordinary.Prosets.Cartesian.
 
-Open Scope ordinary_proset_scope.
+#[local] Open Scope ordinary_proset_scope.
 
 Module CompleteStr.
 

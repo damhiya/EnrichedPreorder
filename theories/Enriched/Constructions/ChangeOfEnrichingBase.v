@@ -4,7 +4,7 @@ Require Import
   EnrichedPreorder.Ordinary.Prosets.Monoidal
   EnrichedPreorder.Enriched.Prosets.Proset.
 
-Open Scope ordinary_proset_scope.
+#[local] Open Scope ordinary_proset_scope.
 
 Program Definition Change@{v1 v2 a}
   {V1 : MonProset@{v1}}
