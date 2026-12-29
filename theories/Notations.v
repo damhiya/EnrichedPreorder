@@ -17,6 +17,11 @@ Reserved Notation "(≡{ A } )" (at level 0).
 Reserved Notation "x ⊗{ M } y" (at level 65, no associativity, format "x  ⊗{ M }  y").
 Reserved Notation "I{ M }" (at level 0, format "I{ M }").
 
+Reserved Notation "u ⋔{ P } x"
+  (at level 65, no associativity, format "u  ⋔{ P }  x").
+Reserved Notation "u ⋅{ C } x"
+  (at level 65, no associativity, format "u  ⋅{ C }  x").
+
 Reserved Notation "x ⊓{ C } y"
   (at level 66, left associativity, format "x  ⊓{ C }  y").
 Reserved Notation "⊤{ C }" (at level 0, format "⊤{ C }").
