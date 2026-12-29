@@ -76,8 +76,7 @@ End SymMonCloStr.
 Export SymMonCloStr (SymMonCloStr).
 Export (coercions) SymMonCloStr.
 
-Notation "[ x , y ]" := (SymMonCloStr.ihom _ _ x y) : ordinary_proset_scope.
-Notation "[ x , y ]{ M }" := (SymMonCloStr.ihom _ M x y) : ordinary_proset_scope.
+Notation "[ x , y ]{ M }" := (SymMonCloStr.ihom M x y) : ordinary_proset_scope.
 
 Module SymMonCloProset.
 

@@ -25,5 +25,4 @@ Reserved Notation "x ⊔{ C } y"
   (at level 67, left associativity, format "x  ⊔{ C }  y").
 Reserved Notation "⊥{ C }" (at level 0, format "⊥{ C }").
 
-Reserved Notation "[ x , y ]" (at level 0, no associativity, format "[  x ,  y  ]").
 Reserved Notation "[ x , y ]{ M }" (at level 0, no associativity, format "[  x ,  y  ]{ M }").
