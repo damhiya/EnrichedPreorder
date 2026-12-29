@@ -49,8 +49,8 @@ Module LargeBicompleteStr.
       intros [y [i e]]. destruct e. exact (H i).
   Qed.
 
-  Definition asCompleteStr@{a i}
-    (A : Proset@{a})
+  Definition largeCompleteStr@{a i}
+    {A : Proset@{a}}
     (C : LargeBicompleteStr A)
     : CompleteStr.CompleteStr@{a i} A :=
     {|
@@ -59,8 +59,8 @@ Module LargeBicompleteStr.
       CompleteStr.meet_represents := largeMeet_represents A (CompleteStr A C);
     |}.
 
-  Definition asCocompleteStr@{a i}
-    (A : Proset@{a})
+  Definition largeCocompleteStr@{a i}
+    {A : Proset@{a}}
     (C : LargeBicompleteStr A)
     : CocompleteStr.CocompleteStr@{a i} A :=
     {|
