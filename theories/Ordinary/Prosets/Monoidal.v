@@ -47,7 +47,8 @@ Notation "I{ M }" := (@MonStr.unit _ M) : ordinary_proset_scope.
 
 Module LaxMonFunctor.
 
-  Record LaxMonFunctor@{u v} (A : MonProset@{u}) (B : MonProset@{v}) : Type@{u} :=
+  Record LaxMonFunctor@{u v}
+    (A : MonProset@{u}) (B : MonProset@{v}) : Type@{max(u,v)} :=
     { Functor :> Functor A B
     ; unit : I{B} ⊑ Functor I{A}
     ; prod : forall x y, Functor x ⊗{B} Functor y ⊑ Functor (x ⊗{A} y)
