@@ -25,7 +25,7 @@ Program Definition toLeftModule@{v a}
   |}.
 Next Obligation.
   intros V A F x y.
-  eapply SymMonCloStr.ihom_adjoint.
+  eapply SymMonCloStr.ihom_represents_right.
   eapply EnrichedFunctor.mono with (f := F).
 Qed.
 

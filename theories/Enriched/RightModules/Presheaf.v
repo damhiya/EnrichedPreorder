@@ -24,8 +24,7 @@ Program Definition toRightModule@{v a}
   |}.
 Next Obligation.
   intros V A F x y.
-  eapply Proset.trans. { eapply SymMonStr.braid. }
-  eapply SymMonCloStr.ihom_adjoint.
+  eapply SymMonCloStr.ihom_represents_left.
   eapply EnrichedFunctor.mono with (f := F).
 Qed.
 

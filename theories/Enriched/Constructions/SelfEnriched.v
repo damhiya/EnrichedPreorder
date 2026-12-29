@@ -15,12 +15,12 @@ Program Definition SelfEnriched@{v}
   |}.
 Next Obligation.
   intros V x.
-  eapply SymMonCloStr.ihom_adjoint.
-  eapply MonStr.unit_left.
+  eapply SymMonCloStr.ihom_represents_left.
+  eapply MonStr.unit_right.
 Qed.
 Next Obligation.
   intros V x y z.
-  eapply SymMonCloStr.compose.
+  eapply SymMonCloStr.compose_left.
 Qed.
 
 #[global] Coercion SelfEnriched : SymMonCloProset >-> EnrichedProset.
