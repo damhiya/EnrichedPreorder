@@ -31,4 +31,10 @@ Reserved Notation "⨅{ C } i , x"
 Reserved Notation "⨆{ C } i , x"
   (at level 10, i binder, x at level 200, format "⨆{ C }  i ,  x").
 
+Reserved Notation "⨅ℓ{ C } i , x"
+  (at level 10, i binder, x at level 200, format "⨅ℓ{ C }  i ,  x").
+
+Reserved Notation "⨆ℓ{ C } i , x"
+  (at level 10, i binder, x at level 200, format "⨆ℓ{ C }  i ,  x").
+
 Reserved Notation "[ x , y ]{ M }" (at level 0, no associativity, format "[  x ,  y  ]{ M }").

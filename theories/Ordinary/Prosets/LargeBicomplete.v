@@ -72,3 +72,9 @@ Module LargeBicompleteStr.
 End LargeBicompleteStr.
 Export LargeBicompleteStr (LargeBicompleteStr).
 Export (coercions) LargeBicompleteStr.
+
+Notation "⨅ℓ{ C } i , x" := (⨅{LargeBicompleteStr.largeCompleteStr C} i, x)
+  : ordinary_proset_scope.
+
+Notation "⨆ℓ{ C } i , x" := (⨆{LargeBicompleteStr.largeCocompleteStr C} i, x)
+  : ordinary_proset_scope.
