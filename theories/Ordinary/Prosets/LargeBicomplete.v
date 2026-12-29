@@ -9,8 +9,8 @@ Require Import
 Module LargeBicompleteStr.
 
   Record LargeBicompleteStr@{a} (A : Proset@{a}) : Type@{a+1} :=
-    { CompleteStr : CompleteStr@{a a} A
-    ; CocompleteStr : CocompleteStr@{a a} A
+    { CompleteStr :> CompleteStr@{a a} A
+    ; CocompleteStr :> CocompleteStr@{a a} A
     }.
 
   Definition largeMeet@{a i j | a <= i}
