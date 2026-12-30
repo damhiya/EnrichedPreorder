@@ -2,6 +2,7 @@
 .direnv
 
 _RocqProject
+_RocqProject.tmp
 RocqMakefile
 RocqMakefile.conf
 .RocqMakefile.d
