@@ -71,9 +71,16 @@ Module EnrichedCartMonStr.
       apply (EnrichedProset.refl V A).
     Qed.
 
-    Definition toCartMonStr : CartMonStr (Underlying A) :=
-      CartMonStr.Build_CartMonStr (Underlying A) (top C) (meet C)
-        (fun x => conj (fun _ => I) (fun _ => top_intro x)) meet_iff.
+    Program Definition toCartMonStr : CartMonStr (Underlying A) :=
+      {| CartMonStr.top := (top C : Underlying A)
+       ; CartMonStr.meet := meet C
+      |}.
+    Next Obligation.
+      intro x. split; intros _.
+      - exact I.
+      - apply top_intro.
+    Qed.
+    Next Obligation. exact meet_iff. Qed.
 
     Lemma meet_hom (x x' y y' : A) :
       (x ⊑ x')%ep ⊓{V} (y ⊑ y')%ep ⊑ (meet C x y ⊑ meet C x' y')%ep.

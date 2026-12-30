@@ -72,9 +72,16 @@ Module EnrichedCocartMonStr.
       I{V} ⊑ (join C x y ⊑ z)%ep.
     Proof. intros hx hy. apply join_iff. now split. Qed.
 
-    Definition toCocartMonStr : CocartMonStr (Underlying A) :=
-      CocartMonStr.Build_CocartMonStr (Underlying A) (bot C) (join C)
-        (fun x => conj (fun _ => I) (fun _ => bot_elim x)) join_iff.
+    Program Definition toCocartMonStr : CocartMonStr (Underlying A) :=
+      {| CocartMonStr.bot := (bot C : Underlying A)
+       ; CocartMonStr.join := join C
+      |}.
+    Next Obligation.
+      intro x. split; intros _.
+      - exact I.
+      - apply bot_elim.
+    Qed.
+    Next Obligation. exact join_iff. Qed.
 
     Lemma join_hom (x x' y y' : A) :
       (x ⊑ x')%ep ⊓{V} (y ⊑ y')%ep ⊑ (join C x y ⊑ join C x' y')%ep.

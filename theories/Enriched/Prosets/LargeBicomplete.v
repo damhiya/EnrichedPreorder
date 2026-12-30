@@ -140,7 +140,9 @@ Module EnrichedLargeBicompleteProset.
   Definition EnrichedCartMonProset@{v a}
     {V : CommQuantale@{v}} (C : EnrichedLargeBicompleteProset@{v a} V)
     : EnrichedCartMonProset@{v a} V :=
-    EnrichedCartMonProset.Build_EnrichedCartMonProset V C C.
+    {| EnrichedCartMonProset.EnrichedProset := _
+     ; EnrichedCartMonProset.EnrichedCartMonStr := C
+    |}.
   Coercion EnrichedCartMonProset
     : EnrichedLargeBicompleteProset
       >-> EnrichedCartMonProset.EnrichedCartMonProset.
@@ -148,7 +150,9 @@ Module EnrichedLargeBicompleteProset.
   Definition EnrichedCocartMonProset@{v a}
     {V : CommQuantale@{v}} (C : EnrichedLargeBicompleteProset@{v a} V)
     : EnrichedCocartMonProset@{v a} V :=
-    EnrichedCocartMonProset.Build_EnrichedCocartMonProset V C C.
+    {| EnrichedCocartMonProset.EnrichedProset := _
+     ; EnrichedCocartMonProset.EnrichedCocartMonStr := C
+    |}.
   Coercion EnrichedCocartMonProset
     : EnrichedLargeBicompleteProset
       >-> EnrichedCocartMonProset.EnrichedCocartMonProset.
@@ -156,7 +160,9 @@ Module EnrichedLargeBicompleteProset.
   Definition EnrichedPoweredProset@{v a}
     {V : CommQuantale@{v}} (C : EnrichedLargeBicompleteProset@{v a} V)
     : EnrichedPoweredProset@{v a} V :=
-    EnrichedPoweredProset.Build_EnrichedPoweredProset V C C.
+    {| EnrichedPoweredProset.EnrichedProset := _
+     ; EnrichedPoweredProset.EnrichedPoweredStr := C
+    |}.
   Coercion EnrichedPoweredProset
     : EnrichedLargeBicompleteProset
       >-> EnrichedPoweredProset.EnrichedPoweredProset.
@@ -164,7 +170,9 @@ Module EnrichedLargeBicompleteProset.
   Definition EnrichedCopoweredProset@{v a}
     {V : CommQuantale@{v}} (C : EnrichedLargeBicompleteProset@{v a} V)
     : EnrichedCopoweredProset@{v a} V :=
-    EnrichedCopoweredProset.Build_EnrichedCopoweredProset V C C.
+    {| EnrichedCopoweredProset.EnrichedProset := _
+     ; EnrichedCopoweredProset.EnrichedCopoweredStr := C
+    |}.
   Coercion EnrichedCopoweredProset
     : EnrichedLargeBicompleteProset
       >-> EnrichedCopoweredProset.EnrichedCopoweredProset.
