@@ -28,8 +28,9 @@ Module EnrichedCartMonStr.
   #[global] Arguments meet_represents {V A} C x y z.
 
   Section Laws.
-    Context {V : CartDblMonProset} {A : EnrichedProset V}.
-    Context (C : EnrichedCartMonStr V A).
+    Universes v a.
+    Context {V : CartDblMonProset@{v}} {A : EnrichedProset@{v a} V}.
+    Context (C : EnrichedCartMonStr@{v a} V A).
 
     Lemma meet_represents_iff (u : V) (x y z : A) :
       u ⊑ (x ⊑ meet C y z)%ep <->
