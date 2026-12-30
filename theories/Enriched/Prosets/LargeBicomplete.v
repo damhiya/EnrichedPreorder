@@ -116,7 +116,7 @@ Notation "⨅{ C } i , w ⋔ x" :=
   (EnrichedLargeBicompleteStr.weightedMeet C _ (fun i => w) (fun i => x))
   : enriched_proset_scope.
 
-Notation "⨆{ C } i , w · x" :=
+Notation "⨆{ C } i , w ⋅ x" :=
   (EnrichedLargeBicompleteStr.weightedJoin C _ (fun i => w) (fun i => x))
   : enriched_proset_scope.
 
@@ -124,7 +124,7 @@ Notation "⨅ℓ{ C } i , w ⋔ x" :=
   (EnrichedLargeBicompleteStr.largeWeightedMeet C _ (fun i => w) (fun i => x))
   : enriched_proset_scope.
 
-Notation "⨆ℓ{ C } i , w · x" :=
+Notation "⨆ℓ{ C } i , w ⋅ x" :=
   (EnrichedLargeBicompleteStr.largeWeightedJoin C _ (fun i => w) (fun i => x))
   : enriched_proset_scope.
 

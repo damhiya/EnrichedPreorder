@@ -40,9 +40,9 @@ Reserved Notation "⨅{ C } i , w ⋔ x"
   (at level 10, i binder, w at level 200, x at level 200,
    format "⨅{ C }  i ,  w  ⋔  x").
 
-Reserved Notation "⨆{ C } i , w · x"
+Reserved Notation "⨆{ C } i , w ⋅ x"
   (at level 10, i binder, w at level 200, x at level 200,
-   format "⨆{ C }  i ,  w  ·  x").
+   format "⨆{ C }  i ,  w  ⋅  x").
 
 Reserved Notation "⨅ℓ{ C } i , x"
   (at level 10, i binder, x at level 200, format "⨅ℓ{ C }  i ,  x").
@@ -54,8 +54,8 @@ Reserved Notation "⨅ℓ{ C } i , w ⋔ x"
   (at level 10, i binder, w at level 200, x at level 200,
    format "⨅ℓ{ C }  i ,  w  ⋔  x").
 
-Reserved Notation "⨆ℓ{ C } i , w · x"
+Reserved Notation "⨆ℓ{ C } i , w ⋅ x"
   (at level 10, i binder, w at level 200, x at level 200,
-   format "⨆ℓ{ C }  i ,  w  ·  x").
+   format "⨆ℓ{ C }  i ,  w  ⋅  x").
 
 Reserved Notation "[ x , y ]{ M }" (at level 0, no associativity, format "[  x ,  y  ]{ M }").
